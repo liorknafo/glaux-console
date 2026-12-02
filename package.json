@@ -61,6 +61,6 @@
     "node": ">=20.19"
   },
   "overrides": {
-    "minimatch": "11.0.4"
+    "minimatch": "11.0.10"
   }
 }
